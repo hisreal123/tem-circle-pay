@@ -1,0 +1,12 @@
+export * from "./dashboard.types";
+export { useDashboard } from "./hooks/useDashboard";
+export { DashboardHome } from "./components/DashboardHome";
+export { DashboardShell } from "./components/DashboardShell";
+export { DashboardGreeting } from "./components/DashboardGreeting";
+export { WalletBalanceCard } from "./components/WalletBalanceCard";
+export { TrustScoreCard } from "./components/TrustScoreCard";
+export { RestrictionBanner } from "./components/RestrictionBanner";
+export { QuickActionsRow } from "./components/QuickActionsRow";
+export { ProductCard } from "./components/ProductCard";
+export { SavingsProductsSection } from "./components/SavingsProductsSection";
+export { RecentActivityFeed } from "./components/RecentActivityFeed";
