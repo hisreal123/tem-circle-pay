@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Root Styles */
+
+html {
+  scroll-behavior: smooth;
+  background: linear-gradient(135deg, #030712 0%, #111827 50%, #1f2937 100%);
+}
+
+body {
+  @apply bg-dark-900 text-white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  @apply w-2;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary-600 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary-500;
+}
+
+/* Text Selection */
+::selection {
+  @apply bg-primary-500 bg-opacity-30 text-primary-200;
+}
+
+/* Smooth Transitions */
+button,
+a,
+input,
+select,
+textarea {
+  @apply transition-all duration-300;
+}
+
+/* Focus Styles */
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-primary-500;
+}
+
+/* Animations */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(34, 197, 94, 0.6);
+  }
+}
+
+@keyframes slide-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Animation Classes */
+.glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+.slide-in-right {
+  animation: slide-in-right 0.3s ease-out;
+}
+
+.slide-in-left {
+  animation: slide-in-left 0.3s ease-out;
+}
+
+.fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+/* Utility Classes */
+.gradient-text {
+  @apply bg-gradient-green bg-clip-text text-transparent;
+}
+
+.glass-morphism {
+  @apply bg-white bg-opacity-5 backdrop-blur-xl border border-white border-opacity-10;
+}
+
+.green-glow {
+  @apply shadow-green-glow;
+}
+
+/* Glass morphism effect */
+.glass {
+  @apply bg-white/10 backdrop-blur-xl border border-white/20;
+}
+
+.glass-dark {
+  @apply bg-dark-800/50 backdrop-blur-xl border border-dark-700/50;
+}
+
+/* Gradients */
+.text-gradient {
+  @apply bg-gradient-to-r from-primary-400 to-emerald-400 bg-clip-text text-transparent;
+}
+
+.bg-gradient-primary {
+  @apply bg-gradient-green;
+}
